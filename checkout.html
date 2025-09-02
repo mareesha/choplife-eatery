@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - ChopLife Eatery</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script> <!-- SweetAlert -->
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="ChopLife Eatery">
+            <h1>ChopLife Eatery</h1>
+        </a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="checkout.html" class="active">Checkout</a>
+            <a href="cart.html">Cart</a>
+            <a href="index.html">About Us</a>
+            <a href="index.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Checkout Section -->
+    <section class="checkout-section">
+        <h2>Checkout</h2>
+
+        <!-- Cart Summary -->
+        <div class="cart-summary">
+            <h3>Your Order</h3>
+            <ul id="cart-items">
+                <!-- Cart items will be inserted here via JavaScript -->
+            </ul>
+            <p><strong>Total:</strong> ₦<span id="total-price">0</span></p>
+        </div>
+
+        <!-- Customer Details Form -->
+        <form id="checkout-form">
+            <h3>Delivery Information</h3>
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" required>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" required>
+
+            <label for="address">Delivery Address:</label>
+            <textarea id="address" required></textarea>
+
+            <!-- Payment Method -->
+            <h3>Payment Method</h3>
+            <label><input type="radio" name="payment" value="cash" checked> Pay on Delivery</label>
+            <label><input type="radio" name="payment" value="card"> Card Payment</label>
+            <label><input type="radio" name="payment" value="transfer"> Bank Transfer</label>
+
+            <!-- Order Button -->
+            <button type="submit" id="confirm-order">Confirm Order</button>
+        </form>
+    </section>
+ <div class="partner">
+        <img src="images/logo.png" alt="Jumia Foods">
+    </div>
+    <footer>
+        <p>&copy; 2025 ChopLife Eatery. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Link to JavaScript files -->
+    <script src="js/checkout.js"></script>
+</body>
+</html>

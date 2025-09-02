@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - ChopLife Eatery</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script> <!-- SweetAlert for better alerts -->
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="ChopLife Eatery">
+            <h1>ChopLife Eatery</h1>
+        </a>
+        <!-- Hamburger Menu Button -->
+        <button class="menu-toggle" onclick="toggleMenu()">&#9776;</button>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="checkout.html">Checkout</a>
+            <a href="cart.html" class="active">Cart</a>
+            <a href="index.html#about">About Us</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="cart">
+        <h2>Your Cart</h2>
+        <div class="cart-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Item</th>
+                        <th>Name</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                        <th>Total</th>
+                        <th>Remove</th>
+                    </tr>
+                </thead>
+                <tbody id="cart-items">
+                    <!-- Dynamic Cart Items Will Load Here -->
+                </tbody>
+            </table>
+
+            <div class="cart-summary">
+                <h3>Order Summary</h3>
+                <p>Subtotal: <span id="subtotal">₦0.00</span></p>
+                <p>Tax (1.5%): <span id="tax">₦0.00</span></p>
+                <p><strong>Total: <span id="total">₦0.00</span></strong></p>
+                <button class="checkout-btn" id="checkout-btn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </section>
+    <div class="partner">
+        <img src="images/logo.png" alt="Jumia Foods">
+    </div>
+    <footer>
+        <p>&copy; 2025 ChopLife Eatery. All Rights Reserved.</p>
+    </footer>
+    
+    <!-- Link to JavaScript file -->
+    <script src="js/cart.js"></script>
+    
+</body>
+</html>
